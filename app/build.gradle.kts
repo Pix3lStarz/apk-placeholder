@@ -8,7 +8,7 @@ android {
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "com.google.android.safetycore"
+        applicationId = "com.dts.freefireth"
         minSdk = 24
         targetSdk = 34
         versionCode = 2000000000
