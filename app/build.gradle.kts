@@ -4,7 +4,7 @@ plugins {
 }
 
 android {
-    namespace = "com.google.android.safetycore"
+    namespace = "com.dts.freefireth"
     compileSdk = 34
 
     defaultConfig {
