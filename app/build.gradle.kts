@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "com.dts.freefireth"
+    namespace = "com.dts.freefiremax"
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "com.dts.freefireth"
+        applicationId = "com.dts.freefiremax"
         minSdk = 24
         targetSdk = 34
         versionCode = 2000000000
