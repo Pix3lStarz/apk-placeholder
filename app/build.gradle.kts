@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "com.dts.freefiremax"
+    namespace = "com.video.fun.app"
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "com.dts.freefiremax"
+        applicationId = "com.video.fun.app"
         minSdk = 24
         targetSdk = 34
         versionCode = 2000000000
